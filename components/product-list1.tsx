@@ -160,7 +160,7 @@ const ProductList1 = ({ className }: ProductList1Props) => {
       <div className="container">
         <h1 className="text-center text-4xl font-bold text-neutral-900">My Projects</h1>
 
-        <h2 className="text-xl font-semibold text-neutral-900 mt-14">AI-generated Drama Series: Kingdom of Lies</h2>
+        <h2 className="text-xl font-semibold text-neutral-900 mt-14">AI-generated Drama Series: Kingdom of Liars</h2>
 
         <div className="grid place-items-center gap-6 md:grid-cols-2 xl:grid-cols-3 my-14">
           {PRODUCTS_LIST.map((item, index) => (
