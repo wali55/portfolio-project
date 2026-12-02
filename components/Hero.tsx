@@ -69,9 +69,6 @@ const Hero = () => {
             <Link target="_blank" href="https://www.facebook.com/wali.ullah.3154284" className="cursor-pointer">
               <Image src="/facebook.png" alt="facebook" width={30} height={30} />
             </Link>
-            <Link target="_blank" href="https://www.linkedin.com/in/wali55/" className="cursor-pointer">
-              <Image src="/linkedin.png" alt="linkedin" width={30} height={30} />
-            </Link>
           </div>
         </div>
       </div>
