@@ -68,12 +68,24 @@ const Navbar1 = ({
       url: "#about",
     },
     {
+      title: "Projects",
+      url: "#projects",
+    },
+    {
+      title: "FB Pages",
+      url: "#fb_pages",
+    },
+    {
       title: "Skills",
       url: "#skills",
     },
     {
-      title: "Experience",
-      url: "#experience",
+      title: "Achievements",
+      url: "#achievements",
+    },
+    {
+      title: "Vision",
+      url: "#vision",
     },
     {
       title: "Education",

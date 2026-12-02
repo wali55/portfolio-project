@@ -19,10 +19,10 @@ const Footer = () => {
         <div className="mt-4 flex gap-3 mt-10">
           <Link
             target="_blank"
-            href="https://github.com/wali55"
+            href="https://www.facebook.com/wali.ullah.3154284"
             className="cursor-pointer"
           >
-            <Image src="/github.png" alt="github" width={30} height={30} />
+            <Image src="/facebook.png" alt="facebook" width={30} height={30} />
           </Link>
           <Link
             target="_blank"
@@ -30,13 +30,6 @@ const Footer = () => {
             className="cursor-pointer"
           >
             <Image src="/linkedin.png" alt="linkedin" width={30} height={30} />
-          </Link>
-          <Link
-            target="_blank"
-            href="https://www.facebook.com/wali.ullah.3154284"
-            className="cursor-pointer"
-          >
-            <Image src="/facebook.png" alt="facebook" width={30} height={30} />
           </Link>
         </div>
       </div>

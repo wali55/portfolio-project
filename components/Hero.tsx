@@ -23,7 +23,7 @@ const Hero = () => {
   };
 
   return (
-    <div id="home" className="max-w-6xl mx-auto mt-60 block w-full md:flex">
+    <div id="home" className="max-w-6xl mx-auto mt-60 block w-full md:flex px-3">
       <div className="w-full md:w-1/2">
         <div className="flex w-full items-center justify-center">
           <Image
@@ -40,7 +40,7 @@ const Hero = () => {
               Mohammad Waliullah
             </h2>
             <h3 className="text-xl font-medium text-neutral-500">
-              SQA Engineer
+              AI Video Content Creator | AI Creative Producer | Digital Storyteller
             </h3>
           </div>
         </div>
@@ -66,14 +66,11 @@ const Hero = () => {
             </Button>
           </div>
           <div className="flex gap-3 mt-4">
-            <Link target="_blank" href="https://github.com/wali55" className="cursor-pointer">
-              <Image src="/github.png" alt="github" width={30} height={30} />
+            <Link target="_blank" href="https://www.facebook.com/wali.ullah.3154284" className="cursor-pointer">
+              <Image src="/facebook.png" alt="facebook" width={30} height={30} />
             </Link>
             <Link target="_blank" href="https://www.linkedin.com/in/wali55/" className="cursor-pointer">
               <Image src="/linkedin.png" alt="linkedin" width={30} height={30} />
-            </Link>
-            <Link target="_blank" href="https://www.facebook.com/wali.ullah.3154284" className="cursor-pointer">
-              <Image src="/facebook.png" alt="facebook" width={30} height={30} />
             </Link>
           </div>
         </div>
